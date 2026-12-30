@@ -1,0 +1,60 @@
+LS. 3 USV
+--------------------------------------------------------------------------------------------------
+
+Aufgabe 2:
+Erstellen Sie zu Ihren aufgelisteten Störungen im Stromversorgungsnetz jeweils kleine Diagramme des zeitlichen Spannungsverlaufs, die die Störung zeigen und fügen
+
+-unterspannung
+-überspannung
+-Stromausfall
+-spannungsspitzen
+-oberwellen
+-Rauschen
+
+
+Aufgabe 3:
+Welche Schäden können durch Störungen im Stromnetz für eine Firma sowie deren IT-Ausstattung entstehen?
+
+=> Schäden
+-  Datenverlust, Kosten
+-  deffekte Geräte
+-  wirtschafftliche Schäden
+
+Aufgabe 4:
+USVs werden bezüglich ihres Betriebsverhaltens je nach Einsatzort, Empfindlichkeit der Geräte sowie Wunsch der Verfügbarkeit der damit abgesicherten Geräte, ausgewählt.
+
+Notieren Sie sich die 3 verschiedenen grundlegenden Arten (Typen) einsetzbarer USVs!
+
+-online-USV(Dauerwandler)(double conversion):
+VFI(Voltage & Frequency Independent)
+* Unterbrechungsfreie Stromversorgung
+* Trennung zwischen Eingangsversorgung und Ausgang
+* Ausgang unabhängig von der Netzversorgung
+* Keine Umschaltung
+* Spannung und Frequenz am Ausgang bleiben stabil
+* Interner Bypass Online USV - Betriebsverhalten VFI
+
+-Line Interaktiv USV:
+VI (Voltage Independent)
+* Aktives Stand-by Power System
+* Kurzzeitig unterbrochene Stromversorgung
+* Keine Frequenzstabilisierung
+* Aktive Off-Line Technologie mit geringer Filterwirkung und Spannungsregulierung
+* Kein interner Bypass
+
+-offline USV(Stand-by):
+* VFD(Voltage and Frequency Dependent)
+* Aktives Stand-by Power System
+* Kurzzeitig unterbrochene Stromversorgung
+* Keine Frequenzstabilisierung
+* Aktive Off-Line Technologie mit geringer Filterwirkung und Spannungsregulierung
+* Kein interner Bypass
+
+Recherchieren Sie bitte, was genau eine Verfügbarkeit von 99,9 % konkret bedeutet!
+
+99,9% Verfügbar => Ausfallzeit/Jahr
+1) 0,1% Ausfallzeit
+2) 0,1% * 365 * 24h = 0,001 * 365 * 24h = 8,76h
+-------------------------------------------------
+99,9999%
+0,0001% = 0,000001 * 365 * 24h * 60 * 60 = 31,536s

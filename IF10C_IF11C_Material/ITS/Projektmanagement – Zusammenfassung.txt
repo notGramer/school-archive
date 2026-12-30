@@ -1,0 +1,34 @@
+Projektmanagement – Zusammenfassung für den Test
+1. Drei Gründe für Projektmanagement
+    • Technischer Fortschritt und Zeitdruck: Innovationszyklen werden immer kürzer, Unternehmen müssen sich schnell anpassen, um konkurrenzfähig zu bleiben.
+    • Steigende Komplexität: Zunehmende Vorschriften, Globalisierung und größere Unternehmensstrukturen erfordern ganzheitliches Denken.
+    • Zunehmendes Wissen: Spezialisierung nimmt zu, mehr Fachkräfte werden benötigt, und Teamarbeit ist essenziell.
+2. Veränderungen in der IT
+    • Schnelle technologische Entwicklungen: Neue Software- und Hardwarelösungen entstehen ständig.
+    • Höhere Komplexität von IT-Projekten: IT-Projekte neigen zu Kosten- und Terminüberschreitungen, weil Anforderungen oft nicht klar definiert sind.
+3. Projektarten (neben IT-Projekten)
+    • Bau- und Investitionsprojekte (z. B. Bau von Fabriken, Erweiterung von Produktionsanlagen)
+    • Forschungs- und Entwicklungsprojekte (z. B. Produktentwicklung, medizinische Forschung)
+    • Organisationsprojekte (z. B. Reorganisation von Unternehmen, Prozessoptimierung)
+    • Marketingprojekte (z. B. Kampagnen, Sponsoring-Events)
+4. Beteiligte an einem IT-Projekt
+    • Auftraggeber: Gibt das Projekt in Auftrag und überwacht den Fortschritt.
+    • Projektleiter: Verantwortlich für die Umsetzung des Projekts, Ressourcen und Zeitmanagement.
+    • Projektteam: Arbeitet an der Umsetzung, trifft Entscheidungen und löst Probleme.
+5. Vier Phasen eines Projektes
+    1. Projektstart: Zieldefinition, Machbarkeitsstudie, Grobplanung.
+    2. Planung: Detaillierte Strukturierung, Zeitplanung, Ressourcenmanagement.
+    3. Realisierung: Umsetzung, Überwachung und Kommunikation.
+    4. Projektabschluss: Präsentation der Ergebnisse, Dokumentation, Evaluation.
+6. Meilensteine – Bedeutung
+    • Definition: Wichtige Zwischenziele im Projekt, die den Fortschritt sichtbar machen.
+    • Funktion: Kontrollpunkte, an denen überprüft wird, ob das Projekt im Zeit- und Kostenrahmen liegt.
+7. Unterschied zwischen Lasten- und Pflichtenheft
+    • Lastenheft: Wird vom Auftraggeber erstellt, beschreibt Anforderungen und Ziele des Projekts.
+    • Pflichtenheft: Wird vom Projektteam erstellt, beschreibt die Umsetzung der Anforderungen.
+8. SMART-Formel für Zielsetzung
+    • S – Spezifisch: Klare und eindeutige Formulierung.
+    • M – Messbar: Zielerreichung muss überprüfbar sein.
+    • A – Angemessen: Ziel sollte realistisch und erreichbar sein.
+    • R – Relevant: Ziel sollte sinnvoll für das Projekt sein.
+    • T – Terminiert: Es muss eine klare Frist gesetzt werden.

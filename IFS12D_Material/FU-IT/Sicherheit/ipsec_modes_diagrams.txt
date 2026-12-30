@@ -1,0 +1,45 @@
+Hier sind die Diagramme, die die IPSec-Modi aus dem PDF-Dokument erklären, als Text-Diagramme dargestellt.
+
+**1. Aufbau des IPSec-Pakets im Tunnelmodus mit ESP**
+
+Dieses Diagramm zeigt, wie das gesamte ursprüngliche IP-Paket im Tunnelmodus gekapselt wird.
+
+*Ursprüngliches IP-Paket:*
++------------------+------------------+
+|    IP-Header     |      Daten       |
++------------------+------------------+
+         |
+         |--> Verschlüsselung
+         V
+*Neues IP-Paket:*
++-------------+--------------+------------------+----------------------+
+| Neuer       | IPSec-Header |  Originaler      | Verschlüsselte Daten |
+| IP-Header   |              |  IP-Header       |                      |
++-------------+--------------+------------------+----------------------+
+
+
+**Erklärung:**
+Im Tunnelmodus wird das *gesamte* ursprüngliche IP-Paket (sowohl Header als auch Daten) verschlüsselt und dann mit einem neuen IP-Header und einem IPSec-Header versehen. Dies verbirgt die ursprünglichen Quell- und Ziel-IP-Adressen.
+
+---
+
+**2. Aufbau des IPSec-Pakets im Transportmodus mit ESP**
+
+Dieses Diagramm zeigt, wie im Transportmodus nur die Nutzdaten des ursprünglichen Pakets verschlüsselt werden.
+
+*Ursprüngliches IP-Paket:*
++------------------+------------------+
+|    IP-Header     |      Daten       |
++------------------+------------------+
+                        |
+                        |--> Verschlüsselung
+                        V
+*Neues IP-Paket:*
++------------------+--------------+----------------------+
+|  Originaler      | IPSec-Header | Verschlüsselte Daten |
+|  IP-Header       |              |                      |
++------------------+--------------+----------------------+
+
+
+**Erklärung:**
+Im Transportmodus bleibt der ursprüngliche IP-Header erhalten und wird nicht verschlüsselt. Nur die Nutzdaten (der "Daten"-Teil) werden verschlüsselt. Ein IPSec-Header wird zwischen dem ursprünglichen IP-Header und den verschlüsselten Daten eingefügt. Dies ist effizienter, verbirgt aber nicht die ursprünglichen IP-Adressen.

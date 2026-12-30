@@ -1,0 +1,37 @@
+# RAID Level 0 Erklärung
+
+## Was ist RAID Level 0?
+
+RAID 0, auch als "Striping" bekannt, ist eine Methode zur Datenspeicherung, bei der Daten blockweise und abwechselnd auf mindestens zwei Festplatten geschrieben werden. Es ist das einfachste RAID-Level und konzentriert sich ausschließlich auf die Steigerung der Lese- und Schreibgeschwindigkeit.
+
+## Visuelle Darstellung
+
+Stellen Sie sich vor, Sie haben eine große Datei, die in mehrere Blöcke (A, B, C, D, E, F) aufgeteilt wird. Bei RAID 0 werden diese Blöcke wie folgt auf zwei Festplatten verteilt:
+
+```
+     Festplatte 1        Festplatte 2
+     +-----------+       +-----------+
+     | Block A   | ----> | Block B   |
+     | Block C   | ----> | Block D   |
+     | Block E   | ----> | Block F   |
+     | ...       |       | ...       |
+     +-----------+       +-----------+
+```
+
+Dadurch können beide Festplatten gleichzeitig arbeiten, was die Lese- und Schreibvorgänge erheblich beschleunigt.
+
+## Vor- und Nachteile von RAID 0
+
+### Vorteile:
+
+*   **Hohe Leistung:** Deutlich schnellere Lese- und Schreibgeschwindigkeiten, da mehrere Festplatten parallel arbeiten. Die Leistung skaliert mit der Anzahl der verwendeten Festplatten.
+*   **Volle Kapazitätsnutzung:** Die gesamte Speicherkapazität aller Festplatten wird genutzt. Es gibt keinen "Overhead" für Redundanz.
+*   **Einfache Implementierung:** RAID 0 ist technisch einfach umzusetzen.
+
+### Nachteile:
+
+*   **Keine Redundanz:** Dies ist der größte Nachteil. Wenn **eine einzige Festplatte** im Verbund ausfällt, sind **alle Daten auf allen Festplatten** verloren. Das Ausfallrisiko steigt mit jeder zusätzlichen Festplatte.
+*   **Nicht für kritische Daten geeignet:** Aufgrund der fehlenden Ausfallsicherheit sollte RAID 0 niemals für wichtige oder unersetzliche Daten verwendet werden.
+*   **Keine Datensicherheit:** Es bietet keinerlei Schutz vor Datenverlust.
+
+Zusammenfassend lässt sich sagen, dass RAID 0 ideal für Anwendungen ist, bei denen maximale Geschwindigkeit erforderlich ist und die Daten leicht wiederhergestellt werden können (z.B. bei der Videobearbeitung oder als temporärer Speicher für große Dateien), aber es ist eine sehr schlechte Wahl für die Speicherung wichtiger Daten.

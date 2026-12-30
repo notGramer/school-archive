@@ -1,0 +1,96 @@
+/* Background color */
+body {
+background-color: whitesmoke;
+}
+/* color and placement of the title */
+h1 {
+color: black;
+}
+
+/* color and placement of the text */
+p {
+color: black;
+background-color: bisque;
+}
+
+header {
+color: black;
+padding: 20px;
+background-color: coral;
+}
+
+header ul {
+    display: flex;
+    list-style-type: none;
+    gap: 10px
+}
+
+header ul li a {
+    text-decoration: none;
+    color: black;
+    background-color: gray;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+header ul li a:hover {
+    background-color: red;
+}
+
+footer {
+background-color: black;
+color: white;
+padding: 10px 20px;
+}
+
+.contact-info {
+    display: flex;
+    align-items: flex-start; /* Align text and image at the top */
+    gap: 20px; /* space between image and text */
+    margin-top: 20px;
+}
+
+.contact-info p {
+    margin: 0;
+}
+
+.contact-info img {
+    max-width: 150px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.houses {
+    display: flex;         /* This lays out <a> elements side by side */
+    gap: 20px;             /* Space between the links/images */
+    flex-wrap: wrap;       /* Wrap on smaller screens */
+}
+
+.houses a {
+    text-decoration: none; /* Optional: remove underline just in case */
+}
+
+.houses img {
+    max-width: 200px;     /* Or use percentage like 15% */
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;   /* Optional: rounded corners */
+    transition: transform 0.2s ease;
+}
+
+.houses img:hover {
+    transform: scale(1.05); /* Optional: zoom effect on hover */
+}
+
+.house {
+    width: 500px; /* Width of container */
+}
+
+.house img {
+    width: 100%;   /* Image fills the container */
+    height: auto;  /* Maintains aspect ratio */
+    display: block; /* Removes unwanted space under image */
+    padding-top: 20px;
+}

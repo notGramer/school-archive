@@ -1,0 +1,35 @@
+1. What is hacktivism? Give a definition.
+
+Hacktivism is a portmanteau of "hacking" and "activism," referring to the use of computer-based techniques to promote political agendas or social change. It encompasses activities such as website defacements, denial-of-service attacks, and information dissemination to advance causes like free speech, human rights, or freedom of information. 
+
+2. Discuss the benefits and dangers of hacktivism.
+
+Benefits of Hacktivism:
+
+    Amplifying Voices: Hacktivism can draw attention to underrepresented or suppressed issues, providing a platform 	
+    for marginalized groups.
+
+    Catalyzing Change: By exposing injustices or unethical practices, hacktivists can pressure organizations or 
+    governments to implement reforms.
+
+Dangers of Hacktivism:
+
+    Legal Repercussions: Unauthorized access to systems is illegal in many jurisdictions, potentially leading to 
+    severe penalties for participants.
+
+    Collateral Damage: Actions like denial-of-service attacks can disrupt services for innocent users and may 
+    escalate conflicts.
+
+    Security Risks: Exposing vulnerabilities can inadvertently aid malicious actors in exploiting these weaknesses.
+
+3. What was the motivation of the NullBulge group? What did they want from Disney?
+
+The group known as NullBulge claimed responsibility for a significant data breach at Disney. They asserted that their motivation was to protest against AI-generated artwork and to advocate for artists' rights, aiming to ensure fair compensation for creators. 
+
+4. How did they attack Disney?
+
+NullBulge reportedly infiltrated Disney's internal systems by compromising a developer who had installed a malicious video game modification. This breach allowed them to access Disney's internal Slack channels, from which they exfiltrated over a terabyte of data.
+
+5. What are the consequences?
+
+The consequences of this attack are multifaceted. The exposed data, which includes internal communications, project details, and personal information, poses significant security risks. There are concerns that this information could be exploited for further cyberattacks. Additionally, the breach has led to legal challenges for Disney, including a lawsuit alleging negligence in protecting employee data. 

@@ -1,0 +1,8 @@
+Personas/Interessenten:
+- Städtische Gebäude
+- Krankenhäuser
+- Polizei
+- Firmen
+- Feuerwehr
+- Privat
+

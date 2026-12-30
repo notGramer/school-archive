@@ -1,0 +1,63 @@
+Zusammenfassung der VPN-Protokolle
+
+Dieses Dokument gibt eine Einführung in VPN-Protokolle, deren Merkmale und wie sie funktionieren.
+
+**1. Was ist ein VPN-Protokoll?**
+
+*   Ein VPN-Protokoll ist die Grundlage für ein Virtual Private Network (VPN).
+*   Es legt fest, wie VPN-Clients und -Server miteinander kommunizieren, wie Verbindungen auf- und abgebaut werden und wie die Daten verschlüsselt werden.
+*   Die Auswahl des richtigen Protokolls hängt von verschiedenen Faktoren ab, wie z.B. der VPN-Architektur, den verwendeten Geräten und dem Sicherheitsbedarf.
+*   VPN-Protokolle lassen sich verschiedenen Schichten des OSI-Modells zuordnen:
+    *   **PPTP, L2TP:** Schicht 2
+    *   **IPSec:** Schicht 3
+    *   **SSL/TLS, OpenVPN:** Schicht 5-7
+
+**2. Beispiele für VPN-Protokolle**
+
+*   **PPTP (Point-to-Point Tunneling Protocol):**
+    *   Wird hauptsächlich von Microsoft unterstützt.
+    *   Verwendet MPPE (Microsoft-Point-to-Point Encryption) auf Basis von RC4 zur Verschlüsselung.
+    *   Gilt als unsicher und sollte in sicherheitskritischen Umgebungen nicht mehr verwendet werden.
+
+*   **IPSec (Internet Protocol Security):**
+    *   Entwickelt, um eine sichere Datenübertragung zu gewährleisten.
+    *   Sollte ältere, unsichere VPN-Protokolle ersetzen.
+    *   Anfänglich war die Konfiguration zwischen Geräten verschiedener Hersteller schwierig, aber diese Probleme sind mittlerweile weitgehend behoben.
+    *   Bietet einen hohen Sicherheitsanspruch, was die manuelle Konfiguration aufwändig machen kann. Assistenzsysteme können hierbei helfen.
+
+**3. IPSec im Detail**
+
+IPSec ist ein wichtiger Bestandteil von IPv6, kann aber auch mit IPv4 verwendet werden. Es bietet zwei verschiedene Betriebsmodi:
+
+*   **Tunnelmodus:**
+    *   Das gesamte ursprüngliche IP-Paket wird verschlüsselt und in ein neues IP-Paket verpackt.
+    *   Dies wird typischerweise für Site-to-Site-VPNs verwendet, bei denen zwei Netzwerke miteinander verbunden werden.
+    *   Vorteil: Angreifer können nur den Anfangs- und Endpunkt des Tunnels sehen, nicht die ursprünglichen IP-Adressen. Die internen Netzwerke müssen nicht für VPN konfiguriert werden.
+
+*   **Transportmodus:**
+    *   Nur die Nutzdaten (Datenteil) des IP-Pakets werden verschlüsselt, der ursprüngliche IP-Header bleibt erhalten.
+    *   Wird für Host-to-Host-Verbindungen verwendet, bei denen zwei einzelne Geräte sicher miteinander kommunizieren.
+    *   Vorteil: Benötigt weniger zusätzliche Daten (Overhead) als der Tunnelmodus.
+    *   Nachteil: Angreifer können die ursprünglichen IP-Adressen sehen.
+
+**4. IPSec-Sicherheitsprotokolle**
+
+IPSec verwendet zwei Hauptprotokolle, um Sicherheit zu gewährleisten:
+
+*   **AH (Authentication Header):**
+    *   Sorgt für die Authentizität und Integrität der Daten. Das heisst, es wird sichergestellt, dass die Daten von der richtigen Quelle stammen und während der Übertragung nicht verändert wurden.
+    *   **Bietet keine Verschlüsselung (Vertraulichkeit).** Die Daten werden im Klartext übertragen.
+
+*   **ESP (Encapsulating Security Payload):**
+    *   Bietet Authentizität, Integrität **und** Verschlüsselung der Daten.
+    *   In den meisten Fällen wird ESP anstelle von oder in Kombination mit AH verwendet, da die Verschlüsselung der Daten eine grundlegende Anforderung ist.
+
+**5. NAT-Traversal (NAT-T)**
+
+*   Ein häufiges Problem bei VPNs ist, dass ein Gerät hinter einem Router mit Network Address Translation (NAT) sitzt.
+*   NAT-Routern verändern die IP-Header, was mit IPSec zu Problemen führen kann.
+*   NAT-Traversal (NAT-T) ist eine Technik, die es IPSec-Paketen ermöglicht, NAT-Router zu passieren. Es kapselt die IPSec-Pakete in UDP-Pakete, die von NAT-Geräten problemlos verarbeitet werden können.
+
+**Fragen zur Wiederholung:**
+
+Das Dokument schliesst mit Übungsfragen, um das Verständnis zu vertiefen. Zum Beispiel wird gefragt, welche Argumente für den Einsatz von IPSec für einen Heimarbeitsplatz sprechen und welche Betriebsart (Tunnel- oder Transportmodus) und welches Protokoll (ESP oder AH) dafür geeignet wären.

@@ -1,0 +1,67 @@
+Definition von Businessplan:
+
+Darstellung der Ziele und der geplanten Verwirklichung eines unternehmerischen Projekts.
+
+Ziele > Strategie > To-Dos
+
+Adressaten:
+- Mitgründer 
+- Bank/Kreditgeber
+- Invenstoren
+- Parnter
+
+
+Businessplan und Inhalte:
+
+* Geschäftsidee:
+  - USP
+  - Geschäftsidee
+  - Kundennutzen
+
+  - Produkt/Dienstleistungen
+  - Unternehmensziele
+
+* Markt:
+  - Konkurenz
+  - Kundengruppen
+  - Kundenbeziehung
+
+  - Zielgruppe
+  - Werbung
+  - Vertrieb
+
+* Finanzierung:
+  - Erlösstruktur
+  - Schlüsselaktivitäten
+  - Schlüsselressourcen
+  - Schlüsselpartner
+
+  - Rechtsform
+  - Liquiditätsplannung
+
+
+
+Schlüsselressourcen:
+-> Materielle Resourcen: Maschinen, Gebäude, Fahrzeuge, Systeme
+-> Geistige Ressourcen: Marken, Firmenwissen, Patente, Urheberrechte, Partnerschaften
+
+-> Personelle Ressourcen: Fachkräfte, Wissenschaftler, Gestalter, Verkäufer
+-> Finazielle Ressourcen: Bargeld, Kreditnahmen, Aktien, Beteiligung Sicherheiten
+
+
+Business Canvas Modell: Definition und zentrale Punkte Inhalte nennen
+
+Definition:
+Das Business Model Canvas ermöglicht einen unmittelbaren Überblick über alle, für die Entwicklung einer Geschäftsidee, wichtigen Bereiche.
+Es gibt einen Überblick über das Geschäftsmodell und ist eine Art Kurzzusammenfassung des Businessplans mit allen zentralen Punkten.
+
+Zentralle Punkte:
+- Wichtige Partner
+- Wichtige Aktivitäten
+- Wichtige Ressourcen
+- Kostenstruktur
+- Nutzenversprechen
+- Kundenbeziehungen
+- Kanäle
+- Einnahmenquellen
+- Kundengruppen
